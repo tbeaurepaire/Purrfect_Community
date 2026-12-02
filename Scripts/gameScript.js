@@ -174,7 +174,12 @@ function initCarousel() {
     currentIndex = event.to;
     updateDescription();
   });
-
+let guessInput = document.getElementById("guessInput");
+  guessInput.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+      checkGuess();
+    }
+  });
   updateDescription();
 }
 
