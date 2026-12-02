@@ -487,8 +487,7 @@ video {
     height: 100%;
     object-fit: cover;
 }
-footer {
-   
+/*footer {  
     text-align: center;
     padding: 20px;
     border-top: 2px solid #d1b3e0;
@@ -499,3 +498,4 @@ footer {
     color: var(--dark-text);
     padding: 25px 15px;
     margin-top: 30px;
+*/
