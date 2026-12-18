@@ -390,6 +390,7 @@ nav.navbar {
     font-style: italic;
     font-size: 1.1em;
     margin-bottom: 20px;
+	max-width: 100%;
 }
 	.card-img-top {
     width: 100%;
